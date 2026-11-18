@@ -3,8 +3,14 @@
 # ---> docker/ui/services/geocode_client.py
 # ======================================================================================================================
 
+import os
+
 import streamlit as st
 from infra.imports import requests
+
+# User-Agent exigé par la politique d'usage de Nominatim.
+# Le contact éventuel est fourni par variable d'environnement (jamais en dur dans le code).
+NOMINATIM_USER_AGENT = os.getenv("NOMINATIM_USER_AGENT", "itineraire-vacances-app/1.0")
 
 
 def pick_best_candidate(results: list[dict], wanted_cp: str, wanted_city: str):
@@ -90,7 +96,7 @@ def geocode_address(address: str, limit: int = 5, wanted_cp: str = "", wanted_ci
 
     url = "https://nominatim.openstreetmap.org/search"
     params = {"q": address, "format": "json", "limit": limit, "addressdetails": 1}
-    headers = {"User-Agent": "streamlit-itinerary-app/1.0 (contact: vominhngocthu@gmail.com)"}
+    headers = {"User-Agent": NOMINATIM_USER_AGENT}
 
     try:
         r = requests.get(url, params=params, headers=headers, timeout=10)
