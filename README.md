@@ -250,5 +250,18 @@ Aucune donnée brute, aucun contenu propriétaire (textes, images, liens, identi
 Ce projet n’est ni affilié, ni soutenu par TripAdvisor ou Airbnb.
 
 ---
+## Droit d’auteur et licence
+
+© 2026 Thu VO. Tous droits réservés.
+
+Le code, l’architecture, le modèle de score PRIME, la documentation et les visuels de ce projet sont la propriété de Thu VO. Ce projet n’est pas distribué sous une licence open source.
+
+Sans autorisation écrite préalable, il est interdit de copier, modifier, distribuer ou réutiliser tout ou partie de ce projet, à des fins commerciales ou non, hormis les droits prévus par la loi et par les conditions d’utilisation de GitHub.
+
+Le moteur `prime_engine_local.py` est confidentiel et n’est pas publié dans ce dépôt.
+
+Les données et composants tiers restent soumis à leurs propres licences.
+
+---
 ## Structure du dépôt
 
